@@ -1,0 +1,36 @@
+# Model weights
+*.pth
+
+# Datasets
+data/
+dataset_final/
+test_unused/
+dataset_balanced/
+
+# Virtual environments
+venv/
+venv312/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Wrong predictions output
+wrong_predictions.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Logs
+*.log
